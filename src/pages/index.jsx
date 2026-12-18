@@ -98,7 +98,7 @@ export default function Home({ data }) {
           in my work.
         </p>
         <p className="enter" style={{ "--i": 3 }}>
-          Currently at{" "}
+          Product Designer at{" "}
           <a
             href="https://shopify.com"
             target="_blank"
